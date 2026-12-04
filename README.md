@@ -1,8 +1,9 @@
 [简体中文](README.md) | [繁體中文](README.zh-TW.md) | [English](README.en.md)
 
+# 周易占星占卜源码：八字排盘、易经、紫微斗数、奇门遁甲与七政四余
+
 [![JavaScript](https://img.shields.io/badge/JavaScript-Web-F7DF1E?logo=javascript&logoColor=111)](https://github.com/masterai-top/Zhouyi-Divination-System-Source-Code) [![Stars](https://img.shields.io/github/stars/masterai-top/Zhouyi-Divination-System-Source-Code?style=social)](https://github.com/masterai-top/Zhouyi-Divination-System-Source-Code/stargazers) [![Pages](https://img.shields.io/badge/GitHub-Pages-222?logo=github)](https://masterai-top.github.io/Zhouyi-Divination-System-Source-Code/)
 
-# 周易源码：八字排盘、易经、紫微斗数、奇门遁甲与七政四余
 
 > 面向传统文化软件研究与合规应用开发的浏览器端项目。仓库公开代码重点包含四柱八字、十神、藏干、刑冲合害、大运流年、时间与天文数据处理；产品截图同时展示无极八字、五行、大六壬、七政四余及综合排盘界面。
 
@@ -61,4 +62,9 @@
 
 公开仓库可验证上述 JavaScript、HTML、文档和截图。部分页面调用服务端接口，因此不能将所有截图对应功能都描述为完全离线或完整开源后端。内容用于传统文化软件展示、研究和产品评估，不构成确定性预测或医疗、法律、金融、投资和人生决策建议。
 
-Telegram：@xuzongbin001 · Email：masterai918@gmail.com
+## 联系
+
+
+Telegram：@xuzongbin001 · 
+
+Email：masterai918@gmail.com

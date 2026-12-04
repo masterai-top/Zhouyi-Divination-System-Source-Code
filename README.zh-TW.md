@@ -37,6 +37,11 @@
 
 <table><tr><td width="50%" align="center"><img src="./Screenshots/baizhipaipan.png" width="470" alt="四柱八字排盘"><br><strong>四柱八字</strong></td><td width="50%" align="center"><img src="./Screenshots/wuxing.png" width="470" alt="五行分析"><br><strong>五行分析</strong></td></tr><tr><td width="50%" align="center"><img src="./Screenshots/daliuren.png" width="470" alt="大六壬排盘"><br><strong>大六壬</strong></td><td width="50%" align="center"><img src="./Screenshots/qizheng2.png" width="470" alt="七政四余详细盘"><br><strong>七政四餘詳細盤</strong></td></tr></table>
 
+## 联系
+Telegram：@xuzongbin001
+
+Email：masterai918@gmail.com
+
 ## Documentation
 
 - [周易與易經原始碼](https://masterai-top.github.io/Zhouyi-Divination-System-Source-Code/zh-tw/zhouyi-yijing-source-code.html)
